@@ -5,11 +5,11 @@
     "source_url_energy": "https://www.eia.gov/opendata/",
     "midwest_region": "Illinois, Indiana, Iowa, Kansas, Michigan, Minnesota, Missouri, Nebraska, North Dakota, Ohio, South Dakota, Wisconsin",
     "latest_period": "November 2026",
-    "generated_utc": "2026-12-08T23:49:27Z",
+    "generated_utc": "2026-12-16T06:12:39Z",
     "note": "Average retail prices. Food from BLS Average Price Data; energy from EIA (Wisconsin electricity & natural gas, Midwest/PADD 2 motor fuels). Items labeled 'U.S. city average' lack a current regional breakout. Data lags roughly two months.",
     "used_api_key": true
   },
-  "summary": "The weekly staples cart costs $54.86 in May 2026, down 1.3% from a year ago. Diesel, on-highway rose the most over the year (+53.6%); Bread, white, pan fell the most (-9.8%).",
+  "summary": "The weekly staples cart costs $54.86 in May 2026, down 1.3% from a year ago. Diesel, on-highway rose the most over the year (+53.6%); Eggs, grade A, large fell the most (-19.5%).",
   "categories": [
     "Meat & eggs",
     "Dairy",
@@ -29,14 +29,14 @@
       "source": "bls",
       "series_id": "APU0200703112",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 6.693
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 6.576
       },
-      "prior_month_value": 6.753,
-      "year_ago_value": null,
-      "change_mom_pct": -0.9,
-      "change_yoy_pct": null,
+      "prior_month_value": 6.693,
+      "year_ago_value": 6.842,
+      "change_mom_pct": -1.7,
+      "change_yoy_pct": -3.9,
       "history": [
         {
           "period": "2023-01",
@@ -217,6 +217,10 @@
         {
           "period": "2026-10",
           "value": 6.693
+        },
+        {
+          "period": "2026-11",
+          "value": 6.576
         }
       ]
     },
@@ -230,14 +234,14 @@
       "source": "bls",
       "series_id": "APU0200FC1101",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 6.805
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 6.74
       },
-      "prior_month_value": 7.253,
-      "year_ago_value": null,
-      "change_mom_pct": -6.2,
-      "change_yoy_pct": null,
+      "prior_month_value": 6.805,
+      "year_ago_value": 6.982,
+      "change_mom_pct": -1.0,
+      "change_yoy_pct": -3.5,
       "history": [
         {
           "period": "2023-01",
@@ -418,6 +422,10 @@
         {
           "period": "2026-10",
           "value": 6.805
+        },
+        {
+          "period": "2026-11",
+          "value": 6.74
         }
       ]
     },
@@ -431,14 +439,14 @@
       "source": "bls",
       "series_id": "APU0200703213",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 9.211
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 8.985
       },
-      "prior_month_value": 8.779,
-      "year_ago_value": null,
-      "change_mom_pct": 4.9,
-      "change_yoy_pct": null,
+      "prior_month_value": 9.211,
+      "year_ago_value": 9.241,
+      "change_mom_pct": -2.5,
+      "change_yoy_pct": -2.8,
       "history": [
         {
           "period": "2023-01",
@@ -619,6 +627,10 @@
         {
           "period": "2026-10",
           "value": 9.211
+        },
+        {
+          "period": "2026-11",
+          "value": 8.985
         }
       ]
     },
@@ -632,14 +644,14 @@
       "source": "bls",
       "series_id": "APU0200703613",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 12.555
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 12.615
       },
-      "prior_month_value": 12.868,
-      "year_ago_value": null,
-      "change_mom_pct": -2.4,
-      "change_yoy_pct": null,
+      "prior_month_value": 12.555,
+      "year_ago_value": 12.734,
+      "change_mom_pct": 0.5,
+      "change_yoy_pct": -0.9,
       "history": [
         {
           "period": "2023-01",
@@ -820,6 +832,10 @@
         {
           "period": "2026-10",
           "value": 12.555
+        },
+        {
+          "period": "2026-11",
+          "value": 12.615
         }
       ]
     },
@@ -833,14 +849,14 @@
       "source": "bls",
       "series_id": "APU0200704111",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 6.561
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 6.227
       },
-      "prior_month_value": 6.504,
-      "year_ago_value": null,
-      "change_mom_pct": 0.9,
-      "change_yoy_pct": null,
+      "prior_month_value": 6.561,
+      "year_ago_value": 6.834,
+      "change_mom_pct": -5.1,
+      "change_yoy_pct": -8.9,
       "history": [
         {
           "period": "2023-01",
@@ -1021,6 +1037,10 @@
         {
           "period": "2026-10",
           "value": 6.561
+        },
+        {
+          "period": "2026-11",
+          "value": 6.227
         }
       ]
     },
@@ -1034,14 +1054,14 @@
       "source": "bls",
       "series_id": "APU0200704212",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 4.622
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 4.57
       },
-      "prior_month_value": 4.755,
-      "year_ago_value": null,
-      "change_mom_pct": -2.8,
-      "change_yoy_pct": null,
+      "prior_month_value": 4.622,
+      "year_ago_value": 4.89,
+      "change_mom_pct": -1.1,
+      "change_yoy_pct": -6.5,
       "history": [
         {
           "period": "2023-01",
@@ -1222,6 +1242,10 @@
         {
           "period": "2026-10",
           "value": 4.622
+        },
+        {
+          "period": "2026-11",
+          "value": 4.57
         }
       ]
     },
@@ -1235,14 +1259,14 @@
       "source": "bls",
       "series_id": "APU0200706111",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 2.001
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 2.118
       },
-      "prior_month_value": 2.149,
-      "year_ago_value": null,
-      "change_mom_pct": -6.9,
-      "change_yoy_pct": null,
+      "prior_month_value": 2.001,
+      "year_ago_value": 2.097,
+      "change_mom_pct": 5.8,
+      "change_yoy_pct": 1.0,
       "history": [
         {
           "period": "2023-01",
@@ -1423,6 +1447,10 @@
         {
           "period": "2026-10",
           "value": 2.001
+        },
+        {
+          "period": "2026-11",
+          "value": 2.118
         }
       ]
     },
@@ -1436,14 +1464,14 @@
       "source": "bls",
       "series_id": "APU0200FF1101",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 3.768
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 3.851
       },
-      "prior_month_value": 3.84,
-      "year_ago_value": null,
-      "change_mom_pct": -1.9,
-      "change_yoy_pct": null,
+      "prior_month_value": 3.768,
+      "year_ago_value": 4.079,
+      "change_mom_pct": 2.2,
+      "change_yoy_pct": -5.6,
       "history": [
         {
           "period": "2023-01",
@@ -1624,6 +1652,10 @@
         {
           "period": "2026-10",
           "value": 3.768
+        },
+        {
+          "period": "2026-11",
+          "value": 3.851
         }
       ]
     },
@@ -1637,14 +1669,14 @@
       "source": "bls",
       "series_id": "APU0000708111",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 2.32
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 2.301
       },
-      "prior_month_value": 2.272,
-      "year_ago_value": null,
-      "change_mom_pct": 2.1,
-      "change_yoy_pct": null,
+      "prior_month_value": 2.32,
+      "year_ago_value": 2.86,
+      "change_mom_pct": -0.8,
+      "change_yoy_pct": -19.5,
       "history": [
         {
           "period": "2023-01",
@@ -1825,6 +1857,10 @@
         {
           "period": "2026-10",
           "value": 2.32
+        },
+        {
+          "period": "2026-11",
+          "value": 2.301
         }
       ]
     },
@@ -1838,14 +1874,14 @@
       "source": "bls",
       "series_id": "APU0000709112",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 4.101
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 4.187
       },
-      "prior_month_value": 4.106,
-      "year_ago_value": null,
-      "change_mom_pct": -0.1,
-      "change_yoy_pct": null,
+      "prior_month_value": 4.101,
+      "year_ago_value": 3.997,
+      "change_mom_pct": 2.1,
+      "change_yoy_pct": 4.8,
       "history": [
         {
           "period": "2023-01",
@@ -2026,6 +2062,10 @@
         {
           "period": "2026-10",
           "value": 4.101
+        },
+        {
+          "period": "2026-11",
+          "value": 4.187
         }
       ]
     },
@@ -2039,14 +2079,14 @@
       "source": "bls",
       "series_id": "APU0000710212",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 6.127
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 5.783
       },
-      "prior_month_value": 6.133,
-      "year_ago_value": null,
-      "change_mom_pct": -0.1,
-      "change_yoy_pct": null,
+      "prior_month_value": 6.127,
+      "year_ago_value": 5.636,
+      "change_mom_pct": -5.6,
+      "change_yoy_pct": 2.6,
       "history": [
         {
           "period": "2023-01",
@@ -2227,6 +2267,10 @@
         {
           "period": "2026-10",
           "value": 6.127
+        },
+        {
+          "period": "2026-11",
+          "value": 5.783
         }
       ]
     },
@@ -2240,14 +2284,14 @@
       "source": "bls",
       "series_id": "APU0200711211",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 0.621
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 0.605
       },
-      "prior_month_value": 0.625,
-      "year_ago_value": null,
-      "change_mom_pct": -0.6,
-      "change_yoy_pct": null,
+      "prior_month_value": 0.621,
+      "year_ago_value": 0.659,
+      "change_mom_pct": -2.6,
+      "change_yoy_pct": -8.2,
       "history": [
         {
           "period": "2023-01",
@@ -2428,6 +2472,10 @@
         {
           "period": "2026-10",
           "value": 0.621
+        },
+        {
+          "period": "2026-11",
+          "value": 0.605
         }
       ]
     },
@@ -2441,14 +2489,14 @@
       "source": "bls",
       "series_id": "APU0200712112",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 0.861
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 0.846
       },
-      "prior_month_value": 0.873,
-      "year_ago_value": null,
-      "change_mom_pct": -1.4,
-      "change_yoy_pct": null,
+      "prior_month_value": 0.861,
+      "year_ago_value": 0.711,
+      "change_mom_pct": -1.7,
+      "change_yoy_pct": 19.0,
       "history": [
         {
           "period": "2023-01",
@@ -2629,6 +2677,10 @@
         {
           "period": "2026-10",
           "value": 0.861
+        },
+        {
+          "period": "2026-11",
+          "value": 0.846
         }
       ]
     },
@@ -2642,14 +2694,14 @@
       "source": "bls",
       "series_id": "APU0200712311",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 2.085
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 2.336
       },
-      "prior_month_value": 2.031,
-      "year_ago_value": null,
-      "change_mom_pct": 2.7,
-      "change_yoy_pct": null,
+      "prior_month_value": 2.085,
+      "year_ago_value": 1.835,
+      "change_mom_pct": 12.0,
+      "change_yoy_pct": 27.3,
       "history": [
         {
           "period": "2023-01",
@@ -2830,6 +2882,10 @@
         {
           "period": "2026-10",
           "value": 2.085
+        },
+        {
+          "period": "2026-11",
+          "value": 2.336
         }
       ]
     },
@@ -3020,14 +3076,14 @@
       "source": "bls",
       "series_id": "APU0200711412",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 2.52
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 2.458
       },
-      "prior_month_value": 2.512,
-      "year_ago_value": null,
-      "change_mom_pct": 0.3,
-      "change_yoy_pct": null,
+      "prior_month_value": 2.52,
+      "year_ago_value": 2.088,
+      "change_mom_pct": -2.5,
+      "change_yoy_pct": 17.7,
       "history": [
         {
           "period": "2023-10",
@@ -3168,6 +3224,10 @@
         {
           "period": "2026-10",
           "value": 2.52
+        },
+        {
+          "period": "2026-11",
+          "value": 2.458
         }
       ]
     },
@@ -3362,14 +3422,14 @@
       "source": "bls",
       "series_id": "APU0000701111",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 0.536
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 0.525
       },
-      "prior_month_value": 0.545,
-      "year_ago_value": null,
-      "change_mom_pct": -1.7,
-      "change_yoy_pct": null,
+      "prior_month_value": 0.536,
+      "year_ago_value": 0.552,
+      "change_mom_pct": -2.1,
+      "change_yoy_pct": -4.9,
       "history": [
         {
           "period": "2023-01",
@@ -3550,6 +3610,10 @@
         {
           "period": "2026-10",
           "value": 0.536
+        },
+        {
+          "period": "2026-11",
+          "value": 0.525
         }
       ]
     },
@@ -3563,14 +3627,14 @@
       "source": "bls",
       "series_id": "APU0000701312",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 1.101
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 1.115
       },
-      "prior_month_value": 1.118,
-      "year_ago_value": null,
-      "change_mom_pct": -1.5,
-      "change_yoy_pct": null,
+      "prior_month_value": 1.101,
+      "year_ago_value": 1.065,
+      "change_mom_pct": 1.3,
+      "change_yoy_pct": 4.7,
       "history": [
         {
           "period": "2023-01",
@@ -3751,6 +3815,10 @@
         {
           "period": "2026-10",
           "value": 1.101
+        },
+        {
+          "period": "2026-11",
+          "value": 1.115
         }
       ]
     },
@@ -3764,14 +3832,14 @@
       "source": "bls",
       "series_id": "APU0000717311",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 9.249
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 9.329
       },
-      "prior_month_value": 9.332,
-      "year_ago_value": null,
-      "change_mom_pct": -0.9,
-      "change_yoy_pct": null,
+      "prior_month_value": 9.249,
+      "year_ago_value": 9.258,
+      "change_mom_pct": 0.9,
+      "change_yoy_pct": 0.8,
       "history": [
         {
           "period": "2023-01",
@@ -3952,6 +4020,10 @@
         {
           "period": "2026-10",
           "value": 9.249
+        },
+        {
+          "period": "2026-11",
+          "value": 9.329
         }
       ]
     },
@@ -3965,14 +4037,14 @@
       "source": "bls",
       "series_id": "APU0000715211",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 1.001
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 0.933
       },
-      "prior_month_value": 1.019,
-      "year_ago_value": null,
-      "change_mom_pct": -1.8,
-      "change_yoy_pct": null,
+      "prior_month_value": 1.001,
+      "year_ago_value": 0.991,
+      "change_mom_pct": -6.8,
+      "change_yoy_pct": -5.9,
       "history": [
         {
           "period": "2023-01",
@@ -4153,6 +4225,10 @@
         {
           "period": "2026-10",
           "value": 1.001
+        },
+        {
+          "period": "2026-11",
+          "value": 0.933
         }
       ]
     },
@@ -4166,14 +4242,14 @@
       "source": "bls",
       "series_id": "APU0200718311",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 6.027
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 5.946
       },
-      "prior_month_value": 6.223,
-      "year_ago_value": null,
-      "change_mom_pct": -3.1,
-      "change_yoy_pct": null,
+      "prior_month_value": 6.027,
+      "year_ago_value": 6.439,
+      "change_mom_pct": -1.3,
+      "change_yoy_pct": -7.7,
       "history": [
         {
           "period": "2023-01",
@@ -4354,6 +4430,10 @@
         {
           "period": "2026-10",
           "value": 6.027
+        },
+        {
+          "period": "2026-11",
+          "value": 5.946
         }
       ]
     },
@@ -4367,14 +4447,14 @@
       "source": "bls",
       "series_id": "APU0200720111",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 1.75
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 1.739
       },
-      "prior_month_value": 1.738,
-      "year_ago_value": null,
-      "change_mom_pct": 0.7,
-      "change_yoy_pct": null,
+      "prior_month_value": 1.75,
+      "year_ago_value": 1.764,
+      "change_mom_pct": -0.6,
+      "change_yoy_pct": -1.4,
       "history": [
         {
           "period": "2023-01",
@@ -4555,6 +4635,10 @@
         {
           "period": "2026-10",
           "value": 1.75
+        },
+        {
+          "period": "2026-11",
+          "value": 1.739
         }
       ]
     },
@@ -4568,14 +4652,14 @@
       "source": "bls",
       "series_id": "APU0200720311",
       "latest": {
-        "period": "2026-10",
-        "period_name": "October 2026",
-        "value": 13.408
+        "period": "2026-11",
+        "period_name": "November 2026",
+        "value": 14.088
       },
-      "prior_month_value": 13.227,
-      "year_ago_value": null,
-      "change_mom_pct": 1.4,
-      "change_yoy_pct": null,
+      "prior_month_value": 13.408,
+      "year_ago_value": 12.835,
+      "change_mom_pct": 5.1,
+      "change_yoy_pct": 9.8,
       "history": [
         {
           "period": "2023-01",
@@ -4756,6 +4840,10 @@
         {
           "period": "2026-10",
           "value": 13.408
+        },
+        {
+          "period": "2026-11",
+          "value": 14.088
         }
       ]
     },
@@ -5833,9 +5921,9 @@
         "series_id": "CUUR0000SA0",
         "label": "CPI-U, U.S. city average, all items (NSA)",
         "latest": {
-          "period": "2026-10",
-          "period_name": "October 2026",
-          "value": 337.511
+          "period": "2026-11",
+          "period_name": "November 2026",
+          "value": 336.04
         },
         "history": [
           {
@@ -6017,6 +6105,10 @@
           {
             "period": "2026-10",
             "value": 337.511
+          },
+          {
+            "period": "2026-11",
+            "value": 336.04
           }
         ]
       },
@@ -6024,9 +6116,9 @@
         "series_id": "CUUR0200SA0",
         "label": "CPI-U, Midwest region, all items (NSA)",
         "latest": {
-          "period": "2026-10",
-          "period_name": "October 2026",
-          "value": 315.154
+          "period": "2026-11",
+          "period_name": "November 2026",
+          "value": 313.276
         },
         "history": [
           {
@@ -6208,6 +6300,10 @@
           {
             "period": "2026-10",
             "value": 315.154
+          },
+          {
+            "period": "2026-11",
+            "value": 313.276
           }
         ]
       }
@@ -6413,7 +6509,7 @@
   "weekly_fuel": {
     "label": "Pump prices this week",
     "geography_label": "Midwest (PADD 2)",
-    "latest_date": "2026-12-07",
+    "latest_date": "2026-12-14",
     "items": [
       {
         "key": "gasoline_weekly",
@@ -6424,18 +6520,14 @@
         "source": "eia",
         "series_id": "PET.EMM_EPMR_PTE_R20_DPG.W",
         "latest": {
-          "date": "2026-12-07",
-          "value": 3.166
+          "date": "2026-12-14",
+          "value": 3.13
         },
-        "prior_week_value": 3.187,
-        "year_ago_value": 2.72,
-        "change_wow_pct": -0.7,
+        "prior_week_value": 3.166,
+        "year_ago_value": 2.69,
+        "change_wow_pct": -1.1,
         "change_yoy_pct": 16.4,
         "history": [
-          {
-            "date": "2025-06-16",
-            "value": 3.026
-          },
           {
             "date": "2025-06-23",
             "value": 3.087
@@ -6743,6 +6835,10 @@
           {
             "date": "2026-12-07",
             "value": 3.166
+          },
+          {
+            "date": "2026-12-14",
+            "value": 3.13
           }
         ]
       },
@@ -6755,18 +6851,14 @@
         "source": "eia",
         "series_id": "PET.EMD_EPD2DXL0_PTE_R20_DPG.W",
         "latest": {
-          "date": "2026-12-07",
-          "value": 5.161
+          "date": "2026-12-14",
+          "value": 4.828
         },
-        "prior_week_value": 5.388,
-        "year_ago_value": 3.635,
-        "change_wow_pct": -4.2,
-        "change_yoy_pct": 42.0,
+        "prior_week_value": 5.161,
+        "year_ago_value": 3.567,
+        "change_wow_pct": -6.5,
+        "change_yoy_pct": 35.4,
         "history": [
-          {
-            "date": "2025-06-16",
-            "value": 3.537
-          },
           {
             "date": "2025-06-23",
             "value": 3.777
@@ -7074,6 +7166,10 @@
           {
             "date": "2026-12-07",
             "value": 5.161
+          },
+          {
+            "date": "2026-12-14",
+            "value": 4.828
           }
         ]
       }
